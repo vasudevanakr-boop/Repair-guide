@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Repair Guide</string>
+    <string name="title">Household Repair Decision Guide</string>
+    <string name="intro">Before you throw it away, check whether it is worth repairing.</string>
+    <string name="start">Start</string>
+</resources>
